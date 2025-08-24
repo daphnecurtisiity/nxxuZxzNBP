@@ -1,0 +1,14 @@
+import random
+
+colors = ['red', 'blue', 'green', 'yellow', 'purple']
+shapes = ['circle', 'square', 'triangle', 'rectangle']
+objects = []
+
+for i in range(10):
+    random_color = random.choice(colors)
+    random_shape = random.choice(shapes)
+    random_object = f'{random_color} {random_shape}'
+    objects.append(random_object)
+
+for obj in objects:
+    print(obj)
